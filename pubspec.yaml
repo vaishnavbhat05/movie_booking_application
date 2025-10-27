@@ -16,10 +16,24 @@ dependencies:
   url_launcher: ^6.3.0
 
   cupertino_icons: ^1.0.8
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.9.0
+  get_it: ^8.0.3 # Dependency injection
+  equatable: ^2.0.7 # Simplifies object equality
+  flutter_bloc: ^9.1.0 # Bloc state management
+  flutter_svg: ^2.0.17 # Render SVG images
+  flutter_secure_storage: ^9.2.4 # Secure storage for sensitive data
+  dio: ^5.8.0+1 # HTTP client with interceptors
+  logger: ^2.5.0 # Logging utility
+  flutter_dotenv: ^6.0.0 # Load environment variables from .env file
+  fpdart: ^1.1.1 # Functional programming utilities
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  build_runner: ^2.4.8
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
 
   flutter_lints: ^4.0.0
 
@@ -27,3 +41,4 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/
+    - assets/error_codes/response_messages.json
