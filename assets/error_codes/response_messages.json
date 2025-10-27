@@ -1,0 +1,58 @@
+{
+  "default": {
+    "_comment": " default case when no specific error code is matched",
+    "en": "An error occurred. Please try again later.",
+    "ar": "حدث خطأ. الرجاء المحاولة مرة أخرى لاحقًا."
+  },
+
+  "01102012": {
+    "_comment": "verifyOtpEndpoint",
+    "en": "Invalid OTP",
+    "ar": "OTP غير صالح"
+  },
+  "01102013": {
+    "_comment": "verifyOtpEndpoint",
+    "en": "OTP expired",
+    "ar": "انتهت صلاحية OTP"
+  },
+  "01102014": {
+    "_comment": "verifyOtpEndpoint",
+    "en": "OTP verification attempts exceeded",
+    "ar": "تم تجاوز محاولات التحقق من OTP"
+  },
+  "01106006": {
+    "_comment": "updateProfileEndpoint",
+    "en": "One or more parameters are invalid or missing",
+    "ar": "معلمة واحدة أو أكثر غير صالحة أو مفقودة"
+  },
+  "01106008": {
+    "_comment": "updateProfileEndpoint",
+    "en": "Invalid file format or size",
+    "ar": "تنسيق الملف أو حجمه غير صالح"
+  },
+  "01106011": {
+    "_comment": "updateProfileEndpoint",
+    "en": "Invalid image format",
+    "ar": "تنسيق الصورة غير صالح"
+  },
+  "01106016": {
+    "_comment": "updateProfileEndpoint",
+    "en": "Email already exists",
+    "ar": "البريد الإلكتروني موجود بالفعل"
+  },
+  "01108014": {
+    "_comment": "phoneNumberEndpoint",
+    "en": "OTP limit exceeded",
+    "ar": "تم تجاوز حد OTP"
+  },
+  "03101006": {
+    "_comment": "submitSearchEndpoint",
+    "en": "One or more parameters are invalid or missing",
+    "ar": "معلمة واحدة أو أكثر غير صالحة أو مفقودة"
+  },
+  "03104015": {
+    "_comment": "confirmBookingEndpoint",
+    "en": "Selection time has expired for this request.",
+    "ar": "انتهى وقت الاختيار لهذا الطلب."
+  }
+}

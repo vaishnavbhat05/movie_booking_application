@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
-import 'home_page.dart';
+import 'package:movie_booking/core/di/injections.dart';
+import 'features/home/presentation/pages/home_page.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await initInjections();
+  await getIt.allReady();
   runApp(const MyApp());
 }
 
